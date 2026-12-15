@@ -113,8 +113,6 @@ Relationship Managers can generate a bespoke, client-ready **10-page Portfolio P
 
 ## 5. Screenshots & Demo
 
-> *Add your screenshots and screen recordings here before publishing:*
-
 - **Public Homepage & Live EVI™ Gauge:** `![Homepage & EVI](./assets/homepage-evi.png)`
 - **4-Step Investor Onboarding Funnel:** `![Onboarding Funnel](./assets/funnel.png)`
 - **RM Operations Terminal (Kanban & Client 360°):** `![RM Dashboard](./assets/rm-dashboard.png)`
