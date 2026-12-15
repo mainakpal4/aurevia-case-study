@@ -1,7 +1,7 @@
 # AUREVIA — Institutional Wealth Management & Advisory Platform
 
 > **Case Study & Architecture Overview** | Built during my Full-Stack Developer Internship  
-> **Live Portal:** [aurevia-ten.vercel.app](https://aurevia-ten.vercel.app/) *(or `aureviawealth.co.in`)*  
+> **Live Portal:** [aurevia-ten.vercel.app](https://aurevia-ten.vercel.app/) or [www.aureviawealth.co.in](https://www.aureviawealth.co.in/) 
 > **Role:** Sole Full-Stack Engineer (Frontend, Backend, AI Pipelines, DevOps)
 
 > [!NOTE]
